@@ -1,0 +1,58 @@
+prefix: "&8[&cgediaoAC&8]&r"
+
+alerts:
+  console: true
+  staff: true
+  player-vl: true
+
+punish:
+  setback: true
+  violation-window-seconds: 60
+
+exempt:
+  permission: gediaoac.bypass
+  players: []
+  uuids: []
+
+checks:
+  movement:
+    enabled: true
+    max-speed: 0.36
+    speed-potion: 0.20
+    sprint-jump-speed: 0.52
+    buffer: 0.10
+  fly:
+    enabled: true
+  ladder:
+    wrong-budget: 0.05
+  liquid:
+    wrong-budget: 0.05
+  velocity:
+    enabled: true
+    retention-ratio: 1.00
+    min-knockback: 0.10
+    window-ms: 100
+    max-ping-compensation-ms: 300
+  clean:
+    level-step: 1
+    interval-ms: 250
+  timer:
+    enabled: true
+    max-position-packets-3s: 63
+    max-burst-packets: 6
+    burst-window-ms: 100
+  teleport:
+    enabled: true
+    max-distance: 3.0
+    max-vertical: 2.0
+  badpackets:
+    enabled: true
+  reach:
+    enabled: true
+    max-reach: 3.10
+    block: true
+    lag-comp-ticks: 1
+  cps:
+    enabled: true
+    max-cps: 15
+    block: true
